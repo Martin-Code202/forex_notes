@@ -1,0 +1,214 @@
+{
+  "main": {
+    "id": "b0e12bd491ca2f34",
+    "type": "split",
+    "children": [
+      {
+        "id": "86099252d2a69471",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "4557184bce848d20",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Free Margin.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Free Margin"
+            }
+          },
+          {
+            "id": "2b04bb01099b034d",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Margin Level.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Margin Level"
+            }
+          }
+        ],
+        "currentTab": 1
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "e05d84043b77dd7a",
+    "type": "split",
+    "children": [
+      {
+        "id": "6219e987078e293c",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "513184671f7fb6a3",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "byModifiedTimeReverse",
+                "autoReveal": true
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "395014aa07611070",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "6fa03f2666f23490",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "right": {
+    "id": "d73a6604f9f978be",
+    "type": "split",
+    "children": [
+      {
+        "id": "d884eee2728f788a",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "52b2c62e1a60f73c",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks"
+            }
+          },
+          {
+            "id": "90dbd1ca26a0e2d7",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links"
+            }
+          },
+          {
+            "id": "e0f6f0ead9c05c6a",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "51d2f761ac11d1e7",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Outline"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false,
+      "bases:Create new base": false
+    }
+  },
+  "active": "2b04bb01099b034d",
+  "lastOpenFiles": [
+    "Free Margin.md",
+    "Margin Level.md",
+    "Margin Trading 101.md",
+    "Account Balance.md",
+    "Floating PL and Realized PL.md",
+    "Margin.md",
+    "Used Margin.md",
+    "Equity.md",
+    "Forex Trading 101.base",
+    "Best Days of the Week to trade Forex.md",
+    "Forex Market Structure.md",
+    "Untitled.base",
+    "Untitled.canvas",
+    "Untitled",
+    "Tokyo Session.md",
+    "Best Times of Day to Trade Forex.md",
+    "Why Trade Forex.md",
+    "Untitled 1.md",
+    "().md",
+    "New York Session.md",
+    "European Session.md",
+    "MAJORS.md",
+    "New York session.md",
+    "[[European Session.md",
+    "Welcome.md",
+    "create a link.md"
+  ]
+}
